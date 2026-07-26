@@ -52,11 +52,70 @@ Open [http://localhost:3000](http://localhost:3000) to view the dashboard.
 ## Project Structure
 
 ```
-src/
-├── app/              # Pages and layouts
-├── components/       # Reusable components
-│   └── ui/           # Primitive UI components
-├── context/          # React contexts (theme, sidebar)
-├── hooks/            # Custom hooks
-└── lib/              # Data and utilities
+auraflow-dashboard/
+├── public/
+├── src/
+│   ├── app/
+│   │   ├── (dashboard)/
+│   │   │   ├── analytics/
+│   │   │   │   └── page.tsx
+│   │   │   ├── help/
+│   │   │   │   └── page.tsx
+│   │   │   ├── invoices/
+│   │   │   │   └── page.tsx
+│   │   │   ├── messages/
+│   │   │   │   └── page.tsx
+│   │   │   ├── projects/
+│   │   │   │   └── page.tsx
+│   │   │   ├── reports/
+│   │   │   │   └── page.tsx
+│   │   │   ├── settings/
+│   │   │   │   └── page.tsx
+│   │   │   ├── tasks/
+│   │   │   │   └── page.tsx
+│   │   │   ├── users/
+│   │   │   │   └── page.tsx
+│   │   │   ├── layout.tsx
+│   │   │   └── page.tsx
+│   │   ├── login/
+│   │   │   └── page.tsx
+│   │   ├── favicon.ico
+│   │   ├── globals.css
+│   │   └── layout.tsx
+│   ├── components/
+│   │   ├── ui/
+│   │   │   ├── avatar.tsx
+│   │   │   ├── badge.tsx
+│   │   │   ├── breadcrumb.tsx
+│   │   │   ├── button.tsx
+│   │   │   ├── card.tsx
+│   │   │   ├── dropdown.tsx
+│   │   │   ├── input.tsx
+│   │   │   ├── modal.tsx
+│   │   │   ├── pagination.tsx
+│   │   │   ├── skeleton.tsx
+│   │   │   ├── tabs.tsx
+│   │   │   └── tooltip.tsx
+│   │   ├── activity-timeline.tsx
+│   │   ├── calendar-widget.tsx
+│   │   ├── chart-card.tsx
+│   │   ├── command-palette.tsx
+│   │   ├── sidebar.tsx
+│   │   ├── stat-card.tsx
+│   │   ├── top-nav.tsx
+│   │   └── weather-widget.tsx
+│   ├── context/
+│   │   ├── sidebar-context.tsx
+│   │   └── theme-context.tsx
+│   ├── hooks/
+│   │   ├── use-animated-counter.ts
+│   │   └── use-command-palette.ts
+│   └── lib/
+│       └── dummy-data.ts
+├── package.json
+├── next.config.ts
+├── tsconfig.json
+├── postcss.config.mjs
+├── eslint.config.mjs
+└── README.md
 ```
