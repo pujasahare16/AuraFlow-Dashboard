@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AuraFlow Dashboard
+
+A premium SaaS productivity and business management dashboard built with modern web technologies. Inspired by the design language of Linear, Stripe, Notion, Vercel, and Framer.
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router)
+- **Language:** TypeScript
+- **Styling:** TailwindCSS v4
+- **Animation:** Framer Motion
+- **Charts:** Recharts
+- **Icons:** Lucide React
+- **Typography:** Inter (Google Fonts)
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the dashboard.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Route | Description |
+|---|---|
+| `/` | Dashboard overview with stats, charts, activity feed |
+| `/login` | Split-screen login with branding |
+| `/users` | User management with data table, filters, modals |
+| `/analytics` | Interactive charts and business metrics |
+| `/settings` | Account settings with 8 sections |
 
-## Learn More
+## Features
 
-To learn more about Next.js, take a look at the following resources:
+- 🎨 Custom design system with 12+ reusable components
+- 🌗 Dark mode with smooth transitions
+- ⌨️ Command palette (Ctrl+K)
+- 📊 Interactive charts (Area, Bar, Pie, Line, Heatmap)
+- 📱 Fully responsive (desktop, tablet, mobile)
+- ♿ WCAG-friendly with keyboard navigation and ARIA labels
+- ✨ Micro-interactions with Framer Motion
+- 🔍 Search and filter functionality
+- 📋 Data table with sorting, pagination, bulk actions
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+src/
+├── app/              # Pages and layouts
+├── components/       # Reusable components
+│   └── ui/           # Primitive UI components
+├── context/          # React contexts (theme, sidebar)
+├── hooks/            # Custom hooks
+└── lib/              # Data and utilities
+```
